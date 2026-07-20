@@ -1,0 +1,20 @@
+<div class="shell">
+  <poc-toolbar />
+  <main class="shell__dock">
+    <dv-dockview
+      [components]="components"
+      [defaultTabComponent]="tabComponent"
+      [watermarkComponent]="watermarkComponent"
+      [rightHeaderActionsComponent]="groupActionsComponent"
+      [leftHeaderActionsComponent]="groupAddComponent"
+      [theme]="workspace.theme()"
+      [noPanelsOverlay]="'watermark'"
+      [floatingGroupBounds]="'boundedWithinViewport'"
+      popoutUrl="popout.html"
+      [getTabContextMenuItems]="tabMenuItems"
+      (ready)="onReady($event)"
+      (didDrop)="onDidDrop($event)"
+    />
+  </main>
+  <poc-status-bar />
+</div>

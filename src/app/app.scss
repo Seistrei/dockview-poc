@@ -1,0 +1,16 @@
+.shell {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.shell__dock {
+  flex: 1;
+  min-height: 0;
+  padding: 8px;
+
+  dv-dockview {
+    display: block;
+    height: 100%;
+  }
+}
